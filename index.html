@@ -286,6 +286,19 @@ footer{padding-block:28px 100px;color:var(--muted);font-size:14px}
   .float-zap{display:none}
 }
 
+/* destaque troca de conector */
+.spot{background:var(--surface);border-block:1px solid var(--line)}
+.spot-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:center}
+.spot-vid{margin:0;position:relative;max-width:380px;justify-self:center;width:100%}
+.spot-vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:22px;background:#000;border:3px solid var(--solder);box-shadow:0 24px 50px rgba(0,0,0,.25)}
+.spot-txt{display:flex;flex-direction:column;gap:14px;min-width:0}
+.spot-txt h2{font-size:clamp(28px,4vw,42px);font-weight:800}
+.spot-txt p{margin:0;color:var(--muted);max-width:56ch}
+.spot-list{list-style:none;margin:4px 0 8px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.spot-list li{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:12px;background:var(--bg);border-left:4px solid var(--solder)}
+.spot-list b{font-size:15.5px}
+.spot-list span{font-size:13.5px;color:var(--muted)}
+
 /* floating */
 .float-zap{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:20;width:60px;height:60px;border-radius:50%;background:var(--zap);display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25);animation:pulse 2.4s ease-out infinite}
 .float-zap svg{width:30px;height:30px}
@@ -298,14 +311,16 @@ footer{padding-block:28px 100px;color:var(--muted);font-size:14px}
   .step-list,.about,.chat-sec .wrap,.busca .wrap,.cats,.local-grid{grid-template-columns:1fr}
   .ad-grid,.gal{grid-template-columns:repeat(2,minmax(0,1fr))}
   .vid-row{grid-template-columns:repeat(2,minmax(0,1fr))}.vid-cta{grid-column:1/-1}
+  .spot-grid{grid-template-columns:1fr;gap:28px}.spot-vid{max-width:320px}
   .stack{height:360px;max-width:440px;width:100%;justify-self:center}
   .proof-row{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}
 }
-@media (max-width:520px){.stack{height:300px}.ph{width:44%}.ad-grid{grid-template-columns:1fr 1fr;gap:10px}.ad-card figcaption{padding:10px}.ad-card span{display:none}.svc-go{display:none}.brand-mark{width:44px;height:44px}.grid{grid-template-columns:1fr}.wa-body{min-height:0}.final{padding:28px 22px}}
+@media (max-width:520px){.spot-list{grid-template-columns:1fr}.stack{height:300px}.ph{width:44%}.ad-grid{grid-template-columns:1fr 1fr;gap:10px}.ad-card figcaption{padding:10px}.ad-card span{display:none}.svc-go{display:none}.brand-mark{width:44px;height:44px}.grid{grid-template-columns:1fr}.wa-body{min-height:0}.final{padding:28px 22px}}
 @media (prefers-reduced-motion:reduce){.wa.play .step{opacity:1!important;transform:none!important}*,*::before,*::after{animation:none!important;transition:none!important}.crack{opacity:0}}
 </style>
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobilePhoneStore", "name": "Adrielson Celulares", "description": "Assistência técnica de celulares em Porto Velho - RO: troca de tela, bateria, conector de carga, reparo de placa e acessórios.", "url": "https://adrielsoncelulares-pvh.vercel.app/", "image": "https://adrielsoncelulares-pvh.vercel.app/fotos/fachada.jpg", "logo": "https://adrielsoncelulares-pvh.vercel.app/fotos/logo.jpg", "telephone": "+55 69 98469-2882", "address": {"@type": "PostalAddress", "streetAddress": "Rua das Camélias, 5911", "addressLocality": "Porto Velho", "addressRegion": "RO", "postalCode": "76811-864", "addressCountry": "BR", "addressNeighborhood": "Eldorado"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "07:30", "closes": "18:00"}], "areaServed": "Porto Velho", "sameAs": ["https://www.instagram.com/adrielson_celulares_ro/"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Serviços", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de Tela iPhone", "description": "Troca de tela de iPhone quebrada, trincada, com mancha ou sem toque. Orçamento grátis pelo WhatsApp e garantia no serviço."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de Tela Samsung", "description": "Tela de Samsung Galaxy (linha A, M, S e outras) quebrada ou sem imagem. Troca rápida com peça de qualidade e garantia."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de Tela Motorola", "description": "Troca de tela para Moto G, Moto E, Edge e outros modelos. Orçamento grátis e serviço com garantia."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de Tela Xiaomi, Redmi e Poco", "description": "Tela quebrada, trincada ou sem toque em Xiaomi, Redmi e Poco. Avaliação grátis e troca com garantia."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de Tela Realme, Infinix e Oppo", "description": "Troca de tela para Realme, Infinix, Oppo e outras marcas. Consulte o seu modelo pelo WhatsApp."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de Tampa e Vidro Traseiro", "description": "Tampa traseira quebrada ou solta? Fazemos a troca e deixamos seu celular com cara de novo."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de Bateria iPhone", "description": "iPhone descarregando rápido, desligando sozinho ou com a saúde da bateria baixa. Troca com bateria nova e garantia."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de Bateria Android", "description": "Bateria viciada, estufada ou que não segura carga em Samsung, Motorola, Xiaomi e outras marcas."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de Conector de Carga", "description": "Celular não carrega, carrega só em uma posição ou o cabo fica frouxo. Troca do conector com garantia."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Celular Não Carrega - Diagnóstico", "description": "Descobrimos se o problema é no cabo, no conector, na bateria ou na placa, antes de qualquer gasto."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Celular Não Liga - Avaliação", "description": "Celular apagou, fica na logo ou reinicia sozinho? Traga para avaliação. Você só paga se aprovar o serviço."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Celular Molhado - Limpeza e Recuperação", "description": "Caiu na água, no vaso ou na piscina? Desligue e traga o quanto antes. Fazemos limpeza e tentativa de recuperação."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Reparo de Câmera Traseira e Frontal", "description": "Câmera embaçada, tremendo, com mancha ou que não abre. Troca de câmera e de lente."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Reparo de Alto-falante e Microfone", "description": "Som baixo, chiando ou ninguém te escuta nas ligações? Reparo de alto-falante, auricular e microfone."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de Botões Liga e Volume", "description": "Botão afundado, travado ou que não responde. Troca rápida com garantia."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de Lente da Câmera", "description": "Lente da câmera trincada ou quebrada. Troca rápida que devolve a nitidez das suas fotos."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Formatação e Atualização de Sistema", "description": "Celular lento, travando, cheio de vírus ou de propaganda. Formatação, limpeza e atualização."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Backup e Transferência de Dados", "description": "Passamos fotos, contatos e WhatsApp do celular antigo para o novo com segurança."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Película de Vidro 3D - Aplicação na Hora", "description": "Película para iPhone, Samsung, Motorola, Xiaomi e outros, aplicada na hora sem bolhas."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Capinhas e Carregadores", "description": "Capinhas, carregadores, cabos e fones para diversos modelos. Consulte disponibilidade pelo WhatsApp."}}]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Troca de conector de carga com solda bem feita - Adrielson Celulares", "description": "Troca do conector de carga USB-C com solda de precisão, feita na bancada da Adrielson Celulares em Porto Velho - RO.", "thumbnailUrl": "https://adrielsoncelulares-pvh.vercel.app/solda-conector.jpg", "contentUrl": "https://adrielsoncelulares-pvh.vercel.app/solda-conector.mp4", "uploadDate": "2026-12-07", "duration": "PT17S"}</script>
 </head>
 <body>
 
@@ -435,6 +450,27 @@ footer{padding-block:28px 100px;color:var(--muted);font-size:14px}
           <figcaption><b>Conector de carga: antes e depois</b><span>Voltou a carregar no mesmo dia</span><a class="ad-cta js-svcmsg" data-msg="Conector de carga" href="#contato" target="_blank" rel="noopener">Quero um orçamento igual →</a></figcaption></figure>
         <figure class="ad-card"><button type="button" class="ad-img js-tile" data-src="fotos/d0e38825.jpg" data-cap="Redmi: antes e depois" data-msg="Redmi: antes e depois"><img src="fotos/d0e38825.jpg" alt="Redmi: antes e depois" loading="lazy" width="720" height="1280"></button>
           <figcaption><b>Redmi: antes e depois</b><span>Reparo completo na bancada</span><a class="ad-cta js-svcmsg" data-msg="Redmi" href="#contato" target="_blank" rel="noopener">Quero um orçamento igual →</a></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="conector" class="spot">
+    <div class="wrap spot-grid">
+      <figure class="spot-vid"><video src="solda-conector.mp4" poster="solda-conector.jpg" muted loop playsinline autoplay preload="metadata" controls></video></figure>
+      <div class="spot-txt">
+        <span class="eyebrow">Troca de conector</span>
+        <h2>Solda bem feita. Carrega de primeira.</h2>
+        <p>Celular só carrega numa posição, o cabo fica frouxo ou não carrega mais? Na maioria das vezes o problema é o conector de carga. Aqui ele é trocado com solda de precisão, do jeito que o vídeo mostra.</p>
+        <ul class="spot-list">
+          <li><b>Solda limpa e firme</b><span>acabamento profissional de bancada</span></li>
+          <li><b>Testado na hora</b><span>você vê o celular carregando antes de levar</span></li>
+          <li><b>Garantia no serviço</b><span>e orçamento grátis</span></li>
+          <li><b>Todas as marcas</b><span>Samsung, Motorola, Xiaomi, iPhone e outras</span></li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-zap js-conector" href="#contato" target="_blank" rel="noopener">Meu celular não carrega</a>
+          <a class="btn btn-solder js-zap" data-tipo="busca" href="#contato" target="_blank" rel="noopener">Buscar meu celular</a>
+        </div>
       </div>
     </div>
   </section>
@@ -916,5 +952,11 @@ footer{padding-block:28px 100px;color:var(--muted);font-size:14px}
   })();
 </script>
 
+<script>
+  (function(){
+    var t="Olá Adrielson! Vi no seu site o vídeo da troca de conector. Meu celular não está carregando direito. O modelo é: ";
+    document.querySelectorAll(".js-conector").forEach(function(a){ a.href="https://wa.me/5569984692882?text="+encodeURIComponent(t); });
+  })();
+</script>
 </body>
 </html>
